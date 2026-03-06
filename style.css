@@ -1,0 +1,69 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background-image:url("flower.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.container{
+    padding:30px;
+    margin-top:30px;
+}
+
+h1{
+    color:#222;
+}
+
+h2{
+    color:#333;
+    margin-top:20px;
+}
+
+p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+ul{
+    margin-left:20px;
+}
+
+li{
+    margin-bottom:5px;
+}
+
+/* Navbar styling */
+.navbar{
+    background-color:#ffb6c1 !important;
+}
+
+.navbar-brand{
+    font-weight:bold;
+    font-size:22px;
+    color:white !important;
+}
+
+.navbar a{
+    color:white !important;
+    font-weight:500;
+}
+
+/* Form styling */
+input, textarea{
+    border-radius:6px;
+}
+
+/* Footer styling */
+footer{
+    background-color:#ffb6c1 !important;
+    color:white;
+    margin-top:40px;
+    padding:15px;
+}
+
+footer a{
+    color:white;
+}
